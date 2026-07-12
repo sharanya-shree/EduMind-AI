@@ -1,0 +1,202 @@
+/* GOOGLE FONT */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+/* PAGE */
+.login-page{
+  min-height:100vh;
+  background:#111315;
+  font-family:"Inter",sans-serif;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  overflow:hidden;
+  padding:40px;
+}
+
+/* BACKGROUND GLOW */
+.login-glow{
+  position:absolute;
+  width:550px;
+  height:550px;
+  background:rgba(255,255,255,.04);
+  border-radius:50%;
+  filter:blur(140px);
+  top:-120px;
+  right:-120px;
+  pointer-events:none;
+}
+
+/* HEADER */
+.login-header{
+  position:absolute;
+  top:35px;
+  left:40px;
+}
+
+/* BACK BUTTON */
+.back-btn{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:12px 20px;
+  background:#202326;
+  color:#fff;
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+  transition:.3s;
+}
+.back-btn:hover{background:#2d3135;}
+
+/* LOGIN CARD */
+.login-card{
+  width:460px;
+  padding:45px;
+  background:#1b1d21;
+  border:1px solid #2d3135;
+  border-radius:24px;
+  box-shadow:0 15px 35px rgba(0,0,0,.35);
+  text-align:center;
+  z-index:2;
+}
+
+/* ICON */
+.login-icon{
+  width:95px;
+  height:95px;
+  margin:0 auto 28px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#25282d;
+  color:#fff;
+  border-radius:50%;
+}
+.eye-icon{
+  cursor:pointer;
+  color:#bfbfbf;
+  transition:.3s;
+}
+.eye-icon:hover{color:#fff;}
+
+/* TITLE */
+.login-card h1{
+  color:#fff;
+  font-size:38px;
+  margin-bottom:10px;
+}
+.subtitle{
+  color:#a9a9a9;
+  line-height:1.8;
+  margin-bottom:35px;
+}
+
+/* INPUTS */
+.input-group{
+  width:100%;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:20px;
+  padding:15px 18px;
+  background:#25282d;
+  border:1px solid #34383d;
+  border-radius:14px;
+  transition:.3s;
+}
+.input-group:focus-within{border-color:#fff;}
+.input-group svg{color:#c8c8c8;}
+.input-group input{
+  width:100%;
+  background:transparent;
+  border:none;
+  outline:none;
+  color:#fff;
+  font:15px "Inter",sans-serif;
+}
+.input-group input::placeholder{color:#8e8e8e;}
+
+/* BUTTONS */
+.login-btn{
+  width:100%;
+  margin-top:10px;
+  padding:15px;
+  background:#fff;
+  color:#000;
+  border:none;
+  border-radius:14px;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+.login-btn:hover{
+  background:#ececec;
+  transform:translateY(-2px);
+}
+
+/* DIVIDER */
+.divider{
+  display:flex;
+  align-items:center;
+  margin:30px 0;
+  color:#8d8d8d;
+}
+.divider::before,
+.divider::after{
+  content:"";
+  flex:1;
+  height:1px;
+  background:#34383d;
+}
+.divider span{
+  margin:0 15px;
+  font-size:14px;
+}
+
+/* GOOGLE BUTTON */
+.google-btn{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+  padding:15px;
+  background:#25282d;
+  color:#fff;
+  border:1px solid #34383d;
+  border-radius:14px;
+  font-size:15px;
+  cursor:pointer;
+  transition:.3s;
+}
+.google-btn:hover{background:#2f3338;}
+.google-icon{
+  width:22px;
+  height:22px;
+}
+
+/* SIGNUP */
+.signup-text{
+  margin-top:30px;
+  color:#9d9d9d;
+  font-size:15px;
+}
+.signup-text span{
+  margin-left:8px;
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+.signup-text span:hover{color:#d6d6d6;}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  .login-page{padding:20px;}
+  .login-card{width:100%;padding:30px;}
+  .login-header{top:20px;left:20px;}
+  .login-card h1{font-size:30px;}
+}
